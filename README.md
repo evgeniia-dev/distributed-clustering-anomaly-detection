@@ -22,7 +22,7 @@ The dataset includes anonymized PCA-transformed features (`V1`–`V28`), `Time`,
 | --- | --- | --- |
 | `01_data_exploration.ipynb` | Dataset structure, quality, class imbalance, and feature exploration | Available |
 | `02_centralized_kmeans.ipynb` | K-means clustering and distance-based anomaly detection | Available |
-| `03_distributed_kmeans.ipynb` | Distributed K-means experiments with Spark | In progress |
+| `03_distributed_kmeans.ipynb` | Distributed K-means experiments with Spark | Available |
 | `04_centralized_dbscan.ipynb` | Density-based clustering and anomaly detection | In progress |
 | `05_distributed_dbscan.ipynb` | Distributed DBSCAN experiments | In progress |
 | `06_final_comparison.ipynb` | Comparison of detection results and computational trade-offs | In progress |

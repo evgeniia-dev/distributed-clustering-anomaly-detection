@@ -2,6 +2,12 @@
 
 **A small-scale experimental project accompanying a bachelor's thesis on distributed clustering algorithms for outlier detection in cybersecurity.**
 
+## Author
+
+**Evgeniia Makhalina**  
+University of Eastern Finland  
+Bachelor's thesis companion project
+
 ## Overview
 
 Clustering can help identify unusual observations when labelled examples are limited or unavailable. However, an outlier is not necessarily a cyberattack or a fraudulent transaction. This project explores that distinction through practical experiments with **K-means** and **DBSCAN**, comparing centralized implementations with distributed approaches using **Apache Spark**.
@@ -84,14 +90,3 @@ Open the available notebooks in numerical order. The dependency list above is a 
 - Unusual observations are not automatically fraudulent; some fraud may resemble normal activity.
 - Small-scale or local Spark experiments do not establish scalability on a real multi-node cluster.
 - Detection performance depends on preprocessing, algorithm parameters, and how anomaly scores or noise points are evaluated.
-
-## Development status
-
-🚧 **Work in progress.*
-* The data exploration and centralized K-means notebooks are available. Distributed K-means, DBSCAN experiments, and the final comparison will be added as they are revised and validated.
-
-## Author
-
-**Evgeniia Makhalina**  
-University of Eastern Finland  
-Bachelor's thesis companion project
